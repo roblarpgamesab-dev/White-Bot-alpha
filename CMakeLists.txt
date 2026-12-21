@@ -55,6 +55,7 @@ add_library(${PROJECT_NAME} SHARED
     src/hacks/autoclicker.cpp
     src/hacks/fake_taps.cpp
     src/hacks/noclip_tint.cpp
+    src/hacks/seasonal_logo.cpp
 
     src/ui/macro_editor.cpp
     src/ui/macro_timeline_layer.cpp
